@@ -1,0 +1,5 @@
+com.example.faceliveness.test.app-androidTest-0 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\generated\res\resValues\androidTest\debug
+com.example.faceliveness.test.app-updated_navigation_xml-1 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.faceliveness.test.app-mergeDebugAndroidTestResources-2 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.faceliveness.test.app-mergeDebugAndroidTestResources-3 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.faceliveness.test.app-debugAndroidTest-4 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

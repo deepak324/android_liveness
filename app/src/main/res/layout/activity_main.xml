@@ -1,0 +1,106 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101820"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Single-Image Passive Face PAD"
+        android:textColor="#FFFFFF"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="5dp" />
+
+    <TextView
+        android:id="@+id/tvCameraMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Front camera"
+        android:textColor="#B9C8D6"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:paddingBottom="8dp" />
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#263746" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Loading model…"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingTop="12dp" />
+
+    <TextView
+        android:id="@+id/tvProbability"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Real probability: --"
+        android:textColor="#D8E2EA"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:paddingTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvThreshold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Decision threshold: 0.50"
+        android:textColor="#D8E2EA"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:paddingTop="8dp" />
+
+    <SeekBar
+        android:id="@+id/thresholdSeekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="90"
+        android:progress="45"
+        android:contentDescription="Decision threshold from 0.05 to 0.95" />
+
+    <TextView
+        android:id="@+id/tvInstruction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Keep one face centered, use steady lighting, and hold still. This app classifies the full camera frame; it does not crop or verify identity."
+        android:textColor="#B9C8D6"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:paddingTop="4dp"
+        android:paddingBottom="10dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnSwitchCamera"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Switch camera" />
+
+        <Button
+            android:id="@+id/btnStartStop"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Stop analysis" />
+    </LinearLayout>
+
+</LinearLayout>

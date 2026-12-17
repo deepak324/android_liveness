@@ -1,0 +1,39 @@
+com.example.faceliveness.app-camera-lifecycle-1.4.2-0 C:\Users\DELL\.gradle\caches\9.0.0\transforms\0f89eadbba77060d00b03edac52f033a\transformed\camera-lifecycle-1.4.2\res
+com.example.faceliveness.app-core-runtime-2.2.0-1 C:\Users\DELL\.gradle\caches\9.0.0\transforms\0fdda29936a5ac248970076c25a518f6\transformed\core-runtime-2.2.0\res
+com.example.faceliveness.app-tracing-1.2.0-2 C:\Users\DELL\.gradle\caches\9.0.0\transforms\1953b36160caebcaf75d60d489f60a89\transformed\tracing-1.2.0\res
+com.example.faceliveness.app-camera-core-1.4.2-3 C:\Users\DELL\.gradle\caches\9.0.0\transforms\43b1cd2cf300439806b4f910f0b4abce\transformed\camera-core-1.4.2\res
+com.example.faceliveness.app-camera-video-1.4.2-4 C:\Users\DELL\.gradle\caches\9.0.0\transforms\47fba54f9b6526a0325f761545cb6c0a\transformed\camera-video-1.4.2\res
+com.example.faceliveness.app-camera-view-1.4.2-5 C:\Users\DELL\.gradle\caches\9.0.0\transforms\57137c44f9fdaa28560b668376b5dbfd\transformed\camera-view-1.4.2\res
+com.example.faceliveness.app-lifecycle-runtime-release-6 C:\Users\DELL\.gradle\caches\9.0.0\transforms\660035ec3b7ff3fac4b6a46020141dfd\transformed\lifecycle-runtime-release\res
+com.example.faceliveness.app-lifecycle-livedata-core-2.9.2-7 C:\Users\DELL\.gradle\caches\9.0.0\transforms\686cd6cbe34db2768047f2b0ba60ad8a\transformed\lifecycle-livedata-core-2.9.2\res
+com.example.faceliveness.app-lifecycle-livedata-2.9.2-8 C:\Users\DELL\.gradle\caches\9.0.0\transforms\7a09df44f64e5dfe6b916f019d85da72\transformed\lifecycle-livedata-2.9.2\res
+com.example.faceliveness.app-startup-runtime-1.1.1-9 C:\Users\DELL\.gradle\caches\9.0.0\transforms\83dd0c6a3df23d4cb47696ebb5266090\transformed\startup-runtime-1.1.1\res
+com.example.faceliveness.app-appcompat-1.7.1-10 C:\Users\DELL\.gradle\caches\9.0.0\transforms\8e72cb0998f8828c4e94da54002f5afd\transformed\appcompat-1.7.1\res
+com.example.faceliveness.app-profileinstaller-1.4.0-11 C:\Users\DELL\.gradle\caches\9.0.0\transforms\8f77c36e46e21352b6a035c8a44df642\transformed\profileinstaller-1.4.0\res
+com.example.faceliveness.app-lifecycle-viewmodel-savedstate-release-12 C:\Users\DELL\.gradle\caches\9.0.0\transforms\a15baf1c618a02c24ff982056b9e3a15\transformed\lifecycle-viewmodel-savedstate-release\res
+com.example.faceliveness.app-activity-1.10.1-13 C:\Users\DELL\.gradle\caches\9.0.0\transforms\a252374140fcf3fb3294239270e3a9b6\transformed\activity-1.10.1\res
+com.example.faceliveness.app-lifecycle-livedata-core-ktx-2.9.2-14 C:\Users\DELL\.gradle\caches\9.0.0\transforms\a41eb0225786188ad5adbf940062eb82\transformed\lifecycle-livedata-core-ktx-2.9.2\res
+com.example.faceliveness.app-lifecycle-process-2.9.2-15 C:\Users\DELL\.gradle\caches\9.0.0\transforms\a653d42386ff56ed8d59f8ab8b9cf0bb\transformed\lifecycle-process-2.9.2\res
+com.example.faceliveness.app-tracing-ktx-1.2.0-16 C:\Users\DELL\.gradle\caches\9.0.0\transforms\a72a4b9ba8becc031a35e99bee40da64\transformed\tracing-ktx-1.2.0\res
+com.example.faceliveness.app-core-1.16.0-17 C:\Users\DELL\.gradle\caches\9.0.0\transforms\a9a7b6c3d3b89c903570d66b33ba669d\transformed\core-1.16.0\res
+com.example.faceliveness.app-activity-ktx-1.10.1-18 C:\Users\DELL\.gradle\caches\9.0.0\transforms\ab3f362fb4e2cbe52f96fb73cb65c70b\transformed\activity-ktx-1.10.1\res
+com.example.faceliveness.app-savedstate-release-19 C:\Users\DELL\.gradle\caches\9.0.0\transforms\adbaf5aa4918daf7d4652501d3292c46\transformed\savedstate-release\res
+com.example.faceliveness.app-core-ktx-1.16.0-20 C:\Users\DELL\.gradle\caches\9.0.0\transforms\b52b82ad95a0761b60654e9eab5867b1\transformed\core-ktx-1.16.0\res
+com.example.faceliveness.app-emoji2-views-helper-1.3.0-21 C:\Users\DELL\.gradle\caches\9.0.0\transforms\b79ddcf5568fa627a41615b06de2791d\transformed\emoji2-views-helper-1.3.0\res
+com.example.faceliveness.app-lifecycle-viewmodel-ktx-2.9.2-22 C:\Users\DELL\.gradle\caches\9.0.0\transforms\bfe8c83b3745fee8b788e0b68d1ad2f9\transformed\lifecycle-viewmodel-ktx-2.9.2\res
+com.example.faceliveness.app-emoji2-1.3.0-23 C:\Users\DELL\.gradle\caches\9.0.0\transforms\c73aeecf74c6d58d457ebbc77418297a\transformed\emoji2-1.3.0\res
+com.example.faceliveness.app-savedstate-ktx-1.3.1-24 C:\Users\DELL\.gradle\caches\9.0.0\transforms\dc3b8f24ef9d24a3386927cd695bae0f\transformed\savedstate-ktx-1.3.1\res
+com.example.faceliveness.app-lifecycle-viewmodel-release-25 C:\Users\DELL\.gradle\caches\9.0.0\transforms\df5f8fa23986333519020014f2057f7e\transformed\lifecycle-viewmodel-release\res
+com.example.faceliveness.app-fragment-1.5.4-26 C:\Users\DELL\.gradle\caches\9.0.0\transforms\ed530e0c3a1a65d61186d8da853fd6ee\transformed\fragment-1.5.4\res
+com.example.faceliveness.app-camera-camera2-1.4.2-27 C:\Users\DELL\.gradle\caches\9.0.0\transforms\eee75aae4a6d69fe7abd54f0a0714c01\transformed\camera-camera2-1.4.2\res
+com.example.faceliveness.app-annotation-experimental-1.4.1-28 C:\Users\DELL\.gradle\caches\9.0.0\transforms\f8abc67e21b91b6c3c8ae5919ab23164\transformed\annotation-experimental-1.4.1\res
+com.example.faceliveness.app-core-viewtree-1.0.0-29 C:\Users\DELL\.gradle\caches\9.0.0\transforms\fb0399364cb325ba1c64d21df5c44cc8\transformed\core-viewtree-1.0.0\res
+com.example.faceliveness.app-appcompat-resources-1.7.1-30 C:\Users\DELL\.gradle\caches\9.0.0\transforms\fb7d84a1ee4a5a432c8b5fbae159f2f7\transformed\appcompat-resources-1.7.1\res
+com.example.faceliveness.app-pngs-31 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\generated\res\pngs\debug
+com.example.faceliveness.app-resValues-32 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\generated\res\resValues\debug
+com.example.faceliveness.app-updated_navigation_xml-33 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\generated\updated_navigation_xml\debug
+com.example.faceliveness.app-packageDebugResources-34 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.faceliveness.app-packageDebugResources-35 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.faceliveness.app-debug-36 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.faceliveness.app-debug-37 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\src\debug\res
+com.example.faceliveness.app-main-38 F:\methods of prediction\FaceLivenessApp_AndroidStudio_Project\FaceLivenessApp\app\src\main\res

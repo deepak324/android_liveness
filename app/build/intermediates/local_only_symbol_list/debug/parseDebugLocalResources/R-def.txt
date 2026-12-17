@@ -1,0 +1,14 @@
+R_DEF: Internal format may change without notice
+local
+id btnStartStop
+id btnSwitchCamera
+id previewView
+id thresholdSeekBar
+id tvCameraMode
+id tvInstruction
+id tvProbability
+id tvStatus
+id tvThreshold
+layout activity_main
+string app_name
+style Theme.FaceLiveness

@@ -1,0 +1,4 @@
+#Fri Nov 20 23:37:51 CET 2026
+base.0=F\:\\methods of prediction\\FaceLivenessApp_AndroidStudio_Project\\FaceLivenessApp\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex
